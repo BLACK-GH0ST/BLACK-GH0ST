@@ -1,10 +1,7 @@
 
-- 👋 Hi, I’m @BLAK-G0HST
+- 👋 Hi, I’m Yehoshua
 - 👀 I’m interested in Game development especially indie games
 - 🌱 I’m currently learning Game programming and graphics prorgamming with OpenGL, Vulkan and Direct X
 - 💞️ I’m looking to collaborate with other game developers
 
-<!---
-BLACK-GH0ST/BLACK-GH0ST is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- Currently Building a game Engine - UMBRA ENGINE
